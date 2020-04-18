@@ -1,6 +1,7 @@
 The `warnings` command will show any warnings in the provided GEDCOM file.
 
-# Usage
+Usage
+-----
 
 ```bash
 gedcom warnings myfile.ged
@@ -11,5 +12,8 @@ Each output line represents a single warning. If your terminal is not wide enoug
 ```
 The baptism (9 May 1802) was before the birth (1806) of Eleanor Wherrett (b. 1802, d. 1880).
 ```
+
+Issues
+------
 
 If you notice any mistakes, wish to suggest a new type of warning or have just general feedback, please [open an issue on Github](https://github.com/elliotchance/gedcom/issues).
