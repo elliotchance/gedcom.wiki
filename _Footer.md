@@ -1,4 +1,1 @@
-
-***
-
-[Download the latest version](https://github.com/elliotchance/gedcom/releases) | [Open an issue](https://github.com/elliotchance/gedcom/issues)
+[Home](https://github.com/elliotchance/gedcom/wiki) | [Download the latest version](https://github.com/elliotchance/gedcom/releases) | [Open an issue](https://github.com/elliotchance/gedcom/issues)
