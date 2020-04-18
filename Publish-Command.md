@@ -1,4 +1,4 @@
-The `publish` renders a GEDCOM file into HTML pages that can be shared and published easily.
+The `publish` command renders a GEDCOM file into HTML pages that can be shared and published easily.
 
 Usage
 -----
